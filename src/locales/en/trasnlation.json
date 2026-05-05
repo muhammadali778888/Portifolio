@@ -1,0 +1,142 @@
+{
+    "nav": {
+        "about": "About",
+        "projects": "Projects",
+        "experience": "Experience",
+        "testimonials": "Testimonials",
+        "contact": "Contact Me"
+    },
+    "hero": {
+        "badge": "Software Engineer • React Specialist",
+        "title1": "Crafting digital",
+        "title2": "experiences with",
+        "title3": "precision.",
+        "desc": "I'm Pedro Machado — building scalable and performant web apps with React, Next.js and TypeScript.",
+        "contact": "Contact Me",
+        "download": "Download CV",
+        "follow": "Follow me:",
+        "scroll": "Scroll"
+    },
+    "about": {
+        "badge": "About Me",
+        "title1": "Building the future,",
+        "title2": "one component at a time.",
+        "p1": "I'm a passionate software engineer with experience in building modern web apps.",
+        "p2": "I specialize in React, Next.js, and TypeScript for scalable applications.",
+        "p3": "When I'm not coding, I explore new technologies and open-source projects.",
+        "quote": "My mission is to create digital experiences that are not just functional but delightful.",
+        "highlights": {
+            "clean": {
+                "title": "Clean Code",
+                "desc": "Writing maintainable and scalable code"
+            },
+            "performance": {
+                "title": "Performance",
+                "desc": "Fast and optimized web applications"
+            },
+            "collaboration": {
+                "title": "Collaboration",
+                "desc": "Working effectively in teams"
+            },
+            "innovation": {
+                "title": "Innovation",
+                "desc": "Using modern technologies"
+            }
+        }
+    },
+    "contact": {
+        "badge": "Get In Touch",
+        "title1": "Let's build",
+        "title2": "something great.",
+        "desc": "Have a project in mind? Send me a message and let's work together.",
+        "form": {
+            "name": "Name",
+            "email": "Email",
+            "message": "Message",
+            "namePlaceholder": "Your name...",
+            "emailPlaceholder": "your@email.com",
+            "messagePlaceholder": "Your message..."
+        },
+        "button": {
+            "send": "Send Message",
+            "sending": "Sending..."
+        },
+        "info": {
+            "title": "Contact Information",
+            "availability": "Currently Available",
+            "availabilityText": "Open for new opportunities and freelance projects."
+        }
+    },
+    "experience": {
+        "badge": "Career Journey",
+        "title1": "Experience",
+        "title2": "that speaks volumes.",
+        "desc": "My journey from junior developer to senior engineer.",
+        "items": [
+            {
+                "period": "2022 — Present",
+                "role": "Senior Frontend Engineer",
+                "company": "Tech Innovators Inc.",
+                "description": "Frontend architecture for fintech apps, micro-frontends, 40% optimization.",
+                "technologies": [
+                    "React",
+                    "TypeScript",
+                    "Next.js",
+                    "GraphQL"
+                ]
+            }
+        ]
+    },
+    "projects": {
+        "badge": "Featured Work",
+        "title1": "Projects that",
+        "title2": "make an impact.",
+        "desc": "A selection of my recent work solving real-world problems.",
+        "viewAll": "View All Projects",
+        "items": [
+            {
+                "title": "Fintech Dashboard",
+                "description": "Financial platform with real-time data and AI insights"
+            },
+            {
+                "title": "E-Commerce Platform",
+                "description": "Full online store system with payment integration"
+            },
+            {
+                "title": "AI Writing Assistant",
+                "description": "GPT powered writing assistant tool"
+            },
+            {
+                "title": "Project Management Tool",
+                "description": "Team collaboration and task tracking system"
+            }
+        ]
+    },
+    "testimonials": {
+        "badge": "What People Say",
+        "title1": "Kind words from",
+        "title2": "amazing people.",
+        "items": [
+            {
+                "quote": "Pedro is one of the most talented engineers I've worked with.",
+                "author": "Sarah Chen",
+                "role": "CTO, Tech Innovators Inc."
+            },
+            {
+                "quote": "He delivered ahead of schedule with excellent quality.",
+                "author": "Michael Rodriguez",
+                "role": "Product Manager, Digital Solutions"
+            },
+            {
+                "quote": "His React and TypeScript skills helped us a lot.",
+                "author": "Emily Watson",
+                "role": "Engineering Lead, StartUp Labs"
+            },
+            {
+                "quote": "Great communicator and team player.",
+                "author": "David Kim",
+                "role": "CEO, Innovation Hub"
+            }
+        ]
+    }
+}

@@ -1,0 +1,142 @@
+{
+    "nav": {
+        "about": "Обо мне",
+        "projects": "Проекты",
+        "experience": "Опыт",
+        "testimonials": "Отзывы",
+        "contact": "Связаться"
+    },
+    "hero": {
+        "badge": "Software Engineer • React специалист",
+        "title1": "Создаю цифровые",
+        "title2": "опыты с",
+        "title3": "точностью.",
+        "desc": "Я Pedro Machado — создаю масштабируемые веб-приложения на React, Next.js и TypeScript.",
+        "contact": "Связаться",
+        "download": "Скачать CV",
+        "follow": "Следите за мной:",
+        "scroll": "Прокрутка"
+    },
+    "about": {
+        "badge": "Обо мне",
+        "title1": "Строю будущее,",
+        "title2": "каждый компонент по отдельности.",
+        "p1": "Я frontend разработчик с опытом создания современных веб приложений.",
+        "p2": "Основные технологии: React, Next.js и TypeScript.",
+        "p3": "В свободное время изучаю новые технологии.",
+        "quote": "Моя цель — создавать удобные и красивые цифровые продукты.",
+        "highlights": {
+            "clean": {
+                "title": "Чистый код",
+                "desc": "Поддерживаемый и масштабируемый код"
+            },
+            "performance": {
+                "title": "Производительность",
+                "desc": "Быстрые веб приложения"
+            },
+            "collaboration": {
+                "title": "Командная работа",
+                "desc": "Эффективная работа в команде"
+            },
+            "innovation": {
+                "title": "Инновации",
+                "desc": "Современные технологии"
+            }
+        }
+    },
+    "contact": {
+        "badge": "Контакты",
+        "title1": "Давайте создадим",
+        "title2": "что-то великое.",
+        "desc": "Есть проект? Напишите мне, и давайте работать вместе.",
+        "form": {
+            "name": "Имя",
+            "email": "Email",
+            "message": "Сообщение",
+            "namePlaceholder": "Ваше имя...",
+            "emailPlaceholder": "ваш@email.com",
+            "messagePlaceholder": "Ваше сообщение..."
+        },
+        "button": {
+            "send": "Отправить",
+            "sending": "Отправка..."
+        },
+        "info": {
+            "title": "Контактная информация",
+            "availability": "Доступен сейчас",
+            "availabilityText": "Открыт для новых проектов и работы."
+        }
+    },
+    "experience": {
+        "badge": "Карьерный путь",
+        "title1": "Опыт",
+        "title2": "который говорит сам за себя.",
+        "desc": "Мой путь от junior до senior разработчика.",
+        "items": [
+            {
+                "period": "2022 — настоящее время",
+                "role": "Senior Frontend Engineer",
+                "company": "Tech Innovators Inc.",
+                "description": "Архитектура frontend, микрофронтенды, оптимизация 40%.",
+                "technologies": [
+                    "React",
+                    "TypeScript",
+                    "Next.js",
+                    "GraphQL"
+                ]
+            }
+        ]
+    },
+    "projects": {
+        "badge": "Избранные работы",
+        "title1": "Проекты, которые",
+        "title2": "производят впечатление.",
+        "desc": "Подборка моих последних работ, решающих реальные задачи.",
+        "viewAll": "Посмотреть все проекты",
+        "items": [
+            {
+                "title": "Финтех панель",
+                "description": "Финансовая платформа с аналитикой в реальном времени и AI-инсайтами"
+            },
+            {
+                "title": "E-Commerce платформа",
+                "description": "Полноценный интернет-магазин с оплатой и управлением товарами"
+            },
+            {
+                "title": "AI помощник для текста",
+                "description": "Инструмент для написания текста с помощью GPT"
+            },
+            {
+                "title": "Система управления проектами",
+                "description": "Платформа для командной работы и управления задачами"
+            }
+        ]
+    },
+    "testimonials": {
+        "badge": "Отзывы",
+        "title1": "Слова от",
+        "title2": "замечательных людей.",
+        "items": [
+            {
+                "quote": "Педро — один из самых талантливых инженеров.",
+                "author": "Sarah Chen",
+                "role": "CTO, Tech Innovators Inc."
+            },
+            {
+                "quote": "Он выполнил проект раньше срока и с высоким качеством.",
+                "author": "Michael Rodriguez",
+                "role": "Product Manager, Digital Solutions"
+            },
+            {
+                "quote": "Отличный специалист по React и TypeScript.",
+                "author": "Emily Watson",
+                "role": "Engineering Lead, StartUp Labs"
+            },
+            {
+                "quote": "Очень хороший командный игрок.",
+                "author": "David Kim",
+                "role": "CEO, Innovation Hub"
+            }
+        ]
+    }
+}

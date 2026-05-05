@@ -1,0 +1,178 @@
+{
+    "nav": {
+        "about": "Haqida",
+        "projects": "Loyihalar",
+        "experience": "Tajriba",
+        "testimonials": "Fikrlar",
+        "contact": "Bog‘lanish"
+    },
+    "hero": {
+        "badge": "Software Engineer • React mutaxassisi",
+        "title1": "Raqamli",
+        "title2": "tajribalarni",
+        "title3": "aniqlik bilan yarataman.",
+        "desc": "Men — Pedro Machado. React, Next.js va TypeScript bilan tez va scalable web app’lar quraman.",
+        "contact": "Bog‘lanish",
+        "download": "CV yuklab olish",
+        "follow": "Meni kuzat:",
+        "scroll": "Scroll"
+    },
+    "about": {
+        "badge": "Men haqimda",
+        "title1": "Kelajakni quraman,",
+        "title2": "har bir komponent orqali.",
+        "p1": "Men zamonaviy web ilovalar yaratishga ixtisoslashgan dasturchiman.",
+        "p2": "React, Next.js va TypeScript asosiy texnologiyalarim.",
+        "p3": "Bo‘sh vaqtimda yangi texnologiyalarni o‘rganaman.",
+        "quote": "Mening maqsadim — foydalanuvchi yoqtiradigan mahsulotlar yaratish.",
+        "highlights": {
+            "clean": {
+                "title": "Toza kod",
+                "desc": "Tushunarli va kengaytiriladigan kod yozish"
+            },
+            "performance": {
+                "title": "Tezlik",
+                "desc": "Optimallashtirilgan tez web ilovalar"
+            },
+            "collaboration": {
+                "title": "Jamoa bilan ishlash",
+                "desc": "Samarali hamkorlik"
+            },
+            "innovation": {
+                "title": "Innovatsiya",
+                "desc": "Zamonaviy texnologiyalar"
+            }
+        }
+    },
+    "contact": {
+        "badge": "Bog‘lanish",
+        "title1": "Birga",
+        "title2": "ajoyib narsa yarataylik.",
+        "desc": "Loyihangiz bormi? Menga yozing va birga ishlaymiz.",
+        "form": {
+            "name": "Ism",
+            "email": "Email",
+            "message": "Xabar",
+            "namePlaceholder": "Ismingiz...",
+            "emailPlaceholder": "emailingiz...",
+            "messagePlaceholder": "Xabaringiz..."
+        },
+        "button": {
+            "send": "Xabar yuborish",
+            "sending": "Yuborilmoqda..."
+        },
+        "info": {
+            "title": "Aloqa ma’lumotlari",
+            "availability": "Hozir ishga tayyorman",
+            "availabilityText": "Yangi loyiha yoki ish takliflari uchun ochiqman."
+        }
+    },
+    "experience": {
+        "badge": "Karyera yo‘li",
+        "title1": "Tajriba",
+        "title2": "ko‘p narsani anglatadi.",
+        "desc": "Karyeram bosqichlari: juniordan senior engineergacha bo‘lgan yo‘l.",
+        "items": [
+            {
+                "period": "2022 — Hozirgacha",
+                "role": "Senior Frontend Engineer",
+                "company": "Tech Innovators Inc.",
+                "description": "Fintech mahsulotlar uchun frontend arxitektura. Micro-frontend, 40% bundle optimizatsiya, 5+ developer mentorlik.",
+                "technologies": [
+                    "React",
+                    "TypeScript",
+                    "Next.js",
+                    "GraphQL"
+                ]
+            },
+            {
+                "period": "2020 — 2022",
+                "role": "Frontend Engineer",
+                "company": "Digital Solutions Co.",
+                "description": "Enterprise React app’lar. Test coverage 85% gacha oshirildi.",
+                "technologies": [
+                    "React",
+                    "Redux",
+                    "Jest",
+                    "Cypress"
+                ]
+            },
+            {
+                "period": "2019 — 2020",
+                "role": "Junior Developer",
+                "company": "StartUp Labs",
+                "description": "SaaS platform MVP dan production gacha. Pixel-perfect UI.",
+                "technologies": [
+                    "React",
+                    "Node.js",
+                    "MongoDB",
+                    "AWS"
+                ]
+            },
+            {
+                "period": "2018 — 2019",
+                "role": "Freelance Developer",
+                "company": "Self-Employed",
+                "description": "15+ website va app. Designdan deploymentgacha.",
+                "technologies": [
+                    "JavaScript",
+                    "PHP",
+                    "WordPress",
+                    "MySQL"
+                ]
+            }
+        ]
+    },
+    "projects": {
+        "badge": "Tanlangan ishlar",
+        "title1": "Loyihalar",
+        "title2": "katta ta’sir qiladi.",
+        "desc": "Men qilgan so‘nggi ishlar, real muammolarni hal qiluvchi web ilovalar.",
+        "viewAll": "Barcha loyihalarni ko‘rish",
+        "items": [
+            {
+                "title": "Fintech Dashboard",
+                "description": "Real vaqt ma’lumotlari va AI tahlillar bilan moliyaviy platforma"
+            },
+            {
+                "title": "E-Commerce Platform",
+                "description": "To‘liq online do‘kon tizimi va payment integratsiya"
+            },
+            {
+                "title": "AI Writing Assistant",
+                "description": "GPT yordamida matn yozish vositasi"
+            },
+            {
+                "title": "Project Management Tool",
+                "description": "Jamoa uchun task boshqaruv platformasi"
+            }
+        ]
+    },
+    "testimonials": {
+        "badge": "Fikrlar",
+        "title1": "Odamlarning",
+        "title2": "fikrlari",
+        "items": [
+            {
+                "quote": "Pedro men ishlagan eng kuchli developerlardan biri. Juda aniq va sifatli kod yozadi.",
+                "author": "Sarah Chen",
+                "role": "CTO, Tech Innovators Inc."
+            },
+            {
+                "quote": "Projectimizni muddatidan oldin topshirdi va juda professional ishladi.",
+                "author": "Michael Rodriguez",
+                "role": "Product Manager, Digital Solutions"
+            },
+            {
+                "quote": "React va TypeScript bo‘yicha juda kuchli mutaxassis.",
+                "author": "Emily Watson",
+                "role": "Engineering Lead, StartUp Labs"
+            },
+            {
+                "quote": "Jamoa bilan juda yaxshi ishlaydi va juda kommunikativ.",
+                "author": "David Kim",
+                "role": "CEO, Innovation Hub"
+            }
+        ]
+    }
+}
